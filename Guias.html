@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Guias.css">
+    <link rel="stylesheet" href="Menu.css">
+</head>
+<body>
+
+    <nav id="Menu" class="navbar navbar-expand-lg" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">EriduDataCore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Início</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Guias
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#Agentes">Agentes</a></li>
+                            <li><a class="dropdown-item" href="#Equipamentos">Equipamentos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#Combate">Combate</a></li>
+                            <li><a class="dropdown-item" href="#Chefes">Chefes</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#Materiais">Materiais</a></li>
+                            <li><a class="dropdown-item" href="#Recursos">Recursos</a></li>
+                        </ul>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Conteúdo
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Desafios</a></li>
+                            <li><a class="dropdown-item" href="#">Eventos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Missões</a></li>
+                            <li><a class="dropdown-item" href="#">História</a></li>
+                        </ul>
+                        <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Novidades
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Códigos</a></li>
+                            <li><a class="dropdown-item" href="#">Versão</a></li>
+                            <li><a class="dropdown-item" href="#">Calendário</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Leaks/Vazamentos</a></li>
+                            <li><a class="dropdown-item" href="#">Live Stream</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-disabled="true" href="#">Sobre</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-primary" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <section id="Começo">
+        <h2>Guias</h2>
+        <div class="w-100"></div>
+        <h5>Tudo o que você precisa para jogar melhor.
+            <p>Explore guias completos, dicas práticas e estratégias para evoluir no jogo sem perder tempo.</p>
+        </h5>
+    </section>
+
+    <div class="w-100" style="padding: 3%;"></div>
+
+    <section id="Colunas">
+        <div class="row text-center align-items-start" style="margin: 0; width: 100%;">
+            <div class="col" id="Coluna_Principal">
+                <h3 id="Agentes">Agentes</h3>
+                <div id="Carrossel_de_Personagens" class="carousel slide">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="card" style="width: 18rem;">
+                                <img src="Imagens/Ícones/Billy.png" class="card-img-top" alt="BillyÍcone">
+                                <div class="card-body">
+                                    <h5 class="card-title">Billy</h5>
+                                    <p class="card-text">Billy Kid -<br>Gentle House</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Tipo: Atacante</li>
+                                    <li class="list-group-item">Atributo: Físico</li>
+                                    <li class="list-group-item">Rank: A</li>
+                                </ul>
+                                <div class="card-body">
+                                    <a href="#" class="btn btn-primary">Prévia</a>
+                                    <a href="#" class="btn btn-primary">Página</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="card" style="width: 18rem;">
+                                <img src="Imagens/Ícones/Lighter.png" class="card-img-top" alt="LighterÍcone">
+                                <div class="card-body">
+                                    <h5 class="card-title">Lighter</h5>
+                                    <p class="card-text">Lighter Lorenz -<br>Filhos de Calydon</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Tipo: Atordoador</li>
+                                    <li class="list-group-item">Atributo: Fogo</li>
+                                    <li class="list-group-item">Rank: S</li>
+                                </ul>
+                                <div class="card-body">
+                                    <a href="#" class="btn btn-primary">Prévia</a>
+                                    <a href="#" class="btn btn-primary">Página</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="card" style="width: 18rem;">
+                                <img src="Imagens/Ícones/Miyabi.png" class="card-img-top" alt="MiyabiÍcone">
+                                <div class="card-body">
+                                    <h5 class="card-title">Miyabi</h5>
+                                    <p class="card-text">Hoshimi Miyabi -<br>Seção 6</p>
+                                </div>
+                                <ul class="list-group list-group-flush">
+                                    <li class="list-group-item">Tipo: Anomalia</li>
+                                    <li class="list-group-item">Atributo: Geada (Gelo)</li>
+                                    <li class="list-group-item">Rank: S</li>
+                                </ul>
+                                <div class="card-body">
+                                    <a href="#" class="btn btn-primary">Prévia</a>
+                                    <a href="#" class="btn btn-primary">Página</a>
+                                </div>
+                            </div>    
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#Carrossel_de_Personagens" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#Carrossel_de_Personagens" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="col" id="Coluna_Principal">
+                <h3 id="Equipamentos">Equipamentos</h3>
+                    <div class="alert alert-primary" role="alert">
+                        <div>
+                            <h6>Em desenvolvimento . . .</h6>
+                        </div>
+                        <img src="Imagens/Estrutura/Coming Soon.jpg" alt="Em Breve" class="card-img-bottom">
+                        <div>
+                            <h6>Este setor ainda está sendo preparado.<br>Volte em breve para conferir!</h6>
+                        </div>
+                    </div>
+            </div>
+
+
+
+
+            <div class="w-100"></div>
+
+
+
+
+            <div class="col" id="Coluna_Principal">
+                <h3 id="Combate">Combate</h3>
+                    <div class="alert alert-primary" role="alert">
+                        <div>
+                            <h6>Em desenvolvimento . . .</h6>
+                        </div>
+                        <img src="Imagens/Estrutura/Coming Soon.jpg" alt="Em Breve" class="card-img-bottom">
+                        <div>
+                            <h6>Este setor ainda está sendo preparado.<br>Volte em breve para conferir!</h6>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="col" id="Coluna_Principal">
+                <h3 id="Chefes">Chefes</h3>
+                    <div class="alert alert-primary" role="alert">
+                        <div>
+                            <h6>Em desenvolvimento . . .</h6>
+                        </div>
+                        <img src="Imagens/Estrutura/Coming Soon.jpg" alt="Em Breve" class="card-img-bottom">
+                        <div>
+                            <h6>Este setor ainda está sendo preparado.<br>Volte em breve para conferir!</h6>
+                        </div>
+                    </div>
+            </div>
+
+
+
+
+            <div class="w-100"></div>
+
+
+
+
+            <div class="col" id="Coluna_Principal">
+                <h3 id="Materiais">Materiais</h3>
+                    <div class="alert alert-primary" role="alert">
+                        <div>
+                            <h6>Em desenvolvimento . . .</h6>
+                        </div>
+                        <img src="Imagens/Estrutura/Coming Soon.jpg" alt="Em Breve" class="card-img-bottom">
+                        <div>
+                            <h6>Este setor ainda está sendo preparado.<br>Volte em breve para conferir!</h6>
+                        </div>
+                    </div>
+            </div>
+
+            <div class="col-12 col-md" id="Coluna_Principal">
+                <h3 id="Recursos">Recursos</h3>
+                    <div class="row align-items-stratch" id="Coluna_Composta">
+                            <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Carga de Bateria.webp" class="card-img-top" alt="Carga de Bateria">
+                                <div class="card-body">
+                                    <h5 class="card-title">Carga de Bateria</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Bateria de Éter.webp" class="card-img-top" alt="Bateria de Éter">
+                                <div class="card-body">
+                                    <h5 class="card-title">Bateria de Éter</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Carga de Bateria Reserva.webp" class="card-img-top" alt="Carga de Bateria Reserva">
+                                <div class="card-body">
+                                    <h5 class="card-title">Carga de Bateria Reserva</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Denny.webp" class="card-img-top" alt="Denny">
+                                <div class="card-body">
+                                    <h5 class="card-title">Denny</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div> 
+
+
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Policromo.webp" class="card-img-top" alt="Policromo">
+                                <div class="card-body">
+                                    <h5 class="card-title">Policromo</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Monocromo.webp" class="card-img-top" alt="Monocromo">
+                                <div class="card-body">
+                                    <h5 class="card-title">Monocromo</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Gravação Original Criptografada.webp" class="card-img-top" alt="Gravação Original Criptografada">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gravação Original Criptogra-<br>fada</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col" id="SubColuna">
+                            <div class="card">
+                                <img src="Imagens/Recursos/Gravação Original.webp" class="card-img-top" alt="Gravação Original">
+                                <div class="card-body">
+                                    <h5 class="card-title">Gravação Original</h5>
+                                    <p class="card-text">[...]</p>
+                                    <a href="#" class="btn btn-primary">Informações <br>(Em breve)</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div> 
+        </div>
+    </section>
+
+
+    <section id="Fim1">
+        <img src="Imagens/Estrutura/Random Play.webp" alt="Random Play">
+    </section>
+
+    <section id="Fim2">
+        <h6>© 2026 Eridu Data Core. All rights reserved</h6>
+    </section>
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</html>

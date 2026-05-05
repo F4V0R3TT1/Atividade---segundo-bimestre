@@ -1,0 +1,138 @@
+[id] {
+  scroll-margin-top: 80px;
+}
+
+
+
+
+#Guias{
+    justify-items: flex-start;
+    color: #ffffff;
+    background-image: url(Imagens/Estrutura/TESTE.avif);
+}
+
+
+
+#Coluna_Principal h3{
+    color: #ffffff;
+    justify-items: center;
+}
+
+.card{
+    margin: 0 auto;
+}
+
+#Coluna_Principal{
+    padding-bottom: 15%;
+    justify-items: center;
+}
+
+
+
+#Carrossel_de_Personagens .card{
+    background-color: #000000;
+    border: 5px solid #b85600;
+    border-top-right-radius: 0px !important;
+    border-top-left-radius: 55px !important;
+    border-radius: 15px;
+}
+#Carrossel_de_Personagens .card .list-group li{
+    color: #ffffff;
+    background-color: #00000000;
+    border-color: #b85600;
+}
+#Carrossel_de_Personagens .card h5{
+    color: #ffffff;
+    padding: 5px;
+    width: 100%;
+    background-color: #383838;
+    border-radius: 10px;
+    border-bottom: 5px solid #1b1b1b;
+    border-right: 5px solid #1b1b1b;
+}
+#Carrossel_de_Personagens .card p{
+    color: #ffffff;
+    padding: 5px;
+    width: 100%;
+    background-color: #383838;
+    border-radius: 10px;
+    border-bottom: 5px solid #1b1b1b;
+    border-right: 5px solid #1b1b1b;
+}
+#Carrossel_de_Personagens .card a{
+    color: #ffffff !important;
+    background-color: #ffffff00 !important;
+    border: 2px solid #ffffff !important;
+}
+#Carrossel_de_Personagens a:hover{
+    color: #000000 !important;
+    background-color: #b85600 !important;
+    border: 2px solid #b85600 !important;
+}
+
+
+
+#Coluna_Composta .card{
+    color: #ffffff;
+    border-radius: 15px;
+    border: 5px solid #b85600;
+    background: #ffffff00;
+    width: fit-content;
+    max-width: 30%;
+    min-width: min-content;
+    height: 100%;
+}
+#SubColuna{
+    padding: 0;
+    justify-content: space-around !important;
+    padding-bottom: 15px;
+}
+#SubColuna h5{
+    padding: 5px;
+    width: 100%;
+    background-color: #383838;
+    border-radius: 10px;
+    border-bottom: 5px solid #1b1b1b;
+    border-right: 5px solid #1b1b1b;
+}
+#SubColuna a{
+    color: #ffffff !important;
+    background-color: #ffffff00 !important;
+    border: 2px solid #ffffff !important;
+}
+#SubColuna a:hover{
+    color: #000000 !important;
+    background-color: #b85600 !important;
+    border: 2px solid #b85600 !important;
+}
+
+
+.alert{
+    color: #ffffff;
+    background-color: #38383800;
+    border-radius: 15px;
+    border: 5px solid #b85600;
+    width: 18rem;
+    max-width: fit-content;
+    justify-items: center;
+}
+.alert img{
+    block-size: auto;
+    width: 100%;
+    border-top: 5px solid #383838;
+    border-radius: 5px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    padding-bottom: 10px;
+}
+.alert div{
+    margin-inline: auto;
+}
+.alert h6{
+    padding: 5px;
+    width: 100%;
+    background-color: #383838;
+    border-radius: 10px;
+    border-bottom: 5px solid #1b1b1b;
+    border-right: 5px solid #1b1b1b;
+}

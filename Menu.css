@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background-color: #000000;
+}
+
+
+nav{
+    width: 100%;
+    background-color: #383838;
+    position: sticky !important;
+    top: 0 !important;
+    left: 0 !important;
+    z-index: 1000;
+    border-bottom: 2px solid #b85600;
+}
+
+
+nav a{
+    color: #ffffff !important;
+}
+nav a:hover{
+    color: #b85600 !important;
+}
+
+
+nav form .form-control{
+    border: 2px solid #ffffff;
+}
+nav form .form-control:hover{
+    border: 2px solid #b85600;
+}
+
+
+nav form button{
+    color: #ffffff !important;
+    background-color: #ffffff00 !important;
+    border: 2px solid #ffffff !important;
+}
+nav form button:hover{
+    color: #383838 !important;
+    background-color: #b85600 !important;
+    border: 2px solid #b85600 !important;
+}
+
+
+
+#Começo{
+    width: 100%;
+    justify-items: flex-start;
+    color: #ffffff;
+    background-image: url(Imagens/Estrutura/TESTE.avif);
+    padding-top: 2%;
+    padding-bottom: 5%;
+}
+#Começo h2{
+    padding-left: 5%;
+    adding-top: 2%;
+}
+#Começo div{
+    height: 2px;
+    background-color: #b85600;
+    margin-top: 1%;
+    margin-bottom: 1%
+}
+#Começo h5{
+    padding-left: 5%;
+    adding-bottom: 5%;
+}
+
+
+
+
+
+#Fim1{
+    width: 100%;
+    background-image: url(Imagens/Estrutura/Tijolo\ preto.png);
+    padding-top: 5%;
+    display: flex;
+    justify-content: center;
+
+}
+#Fim1 img{
+    max-width: 90%;
+}
+#Fim2{
+    padding-top: 15%;
+    width: 100%;
+    background-color: #b85600;
+    align-content: flex-end;
+    border-top: 2px solid #b85600;
+}
+#Fim2 h6{
+    color: #000000;
+    display: flex;
+    justify-content: center;
+}
